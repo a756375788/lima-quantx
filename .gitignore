@@ -1,0 +1,107 @@
+# ============================================
+# 猎马QuantX - Git忽略文件配置
+# ============================================
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+venv/
+ENV/
+env/
+.venv
+
+# ---------- Node.js ----------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm
+.yarn-integrity
+
+# ---------- 前端构建 ----------
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ---------- 日志 ----------
+logs/
+*.log
+log/
+
+# ---------- 数据文件 ----------
+data/
+*.csv
+*.xlsx
+*.db
+*.sqlite3
+
+# ---------- 模型文件 ----------
+models/*.pth
+models/*.pt
+models/*.h5
+models/*.pkl
+models/*.joblib
+
+# ---------- 配置文件（包含敏感信息） ----------
+.env
+.env.local
+.env.*.local
+config.yaml
+secrets.yaml
+
+# ---------- 临时文件 ----------
+tmp/
+temp/
+*.tmp
+*.temp
+
+# ---------- 测试覆盖率 ----------
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# ---------- 文档构建 ----------
+site/
+docs/_build/
+
+# ---------- PID文件 ----------
+*.pid
+
+# ---------- 备份文件 ----------
+*.bak
+*.backup
+*~
